@@ -1,5 +1,5 @@
 {
-  "versie": 67,
+  "versie": 68,
   "ruisPatronen": [
     "stank/hind",
     "lucht",
@@ -121,7 +121,6 @@
     "adam": "amsterdam",
     "rott": "rotterdam",
     "nootdp": "nootdorp",
-    "burg": "burgemeester",
     "pr": "prins",
     "kon": "koningin",
     "st": "sint",
@@ -149,11 +148,5 @@
   "straatBlacklist": [],
   "serverEnabled": true,
   "serverHosts": [],
-  "semafoonBeschikbaar": false,
-  "melding": {
-    "id": "mmvp20qcd",
-    "tekst": "Capcodefilter is experimenteel !!!",
-    "niveau": "info",
-    "doel": "alle"
-  }
+  "semafoonBeschikbaar": false
 }
