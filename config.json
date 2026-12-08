@@ -1,5 +1,5 @@
 {
-  "versie": 68,
+  "versie": 69,
   "ruisPatronen": [
     "stank/hind",
     "lucht",
@@ -143,7 +143,8 @@
     "sgravh": "s-gravenhage",
     "nwkoop": "nieuwkoop",
     "hazrdk": "hazerswoude rijndijk",
-    "nieuwerkerk ad ijssel": "nieuwerkerk aan den ijssel"
+    "nieuwerkerk ad ijssel": "nieuwerkerk aan den ijssel",
+    "katwzh": "katwijk"
   },
   "straatBlacklist": [],
   "serverEnabled": true,
