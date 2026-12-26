@@ -1,5 +1,5 @@
 {
-  "versie": 71,
+  "versie": 72,
   "ruisPatronen": [
     "stank/hind",
     "lucht",
@@ -145,7 +145,8 @@
     "hazrdk": "hazerswoude rijndijk",
     "nieuwerkerk ad ijssel": "nieuwerkerk aan den ijssel",
     "katwzh": "katwijk",
-    "roelvn": "roelofarendsveen"
+    "roelvn": "roelofarendsveen",
+    "rijnbg": "rijnsburg"
   },
   "straatBlacklist": [],
   "serverEnabled": true,
