@@ -1,5 +1,5 @@
 {
-  "versie": 74,
+  "versie": 75,
   "ruisPatronen": [
     "stank/hind",
     "lucht",
@@ -152,11 +152,5 @@
   "straatBlacklist": [],
   "serverEnabled": true,
   "serverHosts": [],
-  "semafoonBeschikbaar": false,
-  "melding": {
-    "id": "mmy7agzjz",
-    "tekst": "Vanwege een regionale stroomstoring was de server  28-12 tijdelijk offline",
-    "niveau": "info",
-    "doel": "alle"
-  }
+  "semafoonBeschikbaar": false
 }
