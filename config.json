@@ -1,5 +1,5 @@
 {
-  "versie": 75,
+  "versie": 76,
   "ruisPatronen": [
     "stank/hind",
     "lucht",
@@ -152,5 +152,6 @@
   "straatBlacklist": [],
   "serverEnabled": true,
   "serverHosts": [],
-  "semafoonBeschikbaar": false
+  "semafoonBeschikbaar": false,
+  "straatUitzonderingen": []
 }
