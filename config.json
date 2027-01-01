@@ -1,5 +1,5 @@
 {
-  "versie": 76,
+  "versie": 77,
   "ruisPatronen": [
     "stank/hind",
     "lucht",
@@ -153,5 +153,11 @@
   "serverEnabled": true,
   "serverHosts": [],
   "semafoonBeschikbaar": false,
-  "straatUitzonderingen": []
+  "straatUitzonderingen": [],
+  "melding": {
+    "id": "mmyd322zw",
+    "tekst": "Let op!!! Er staat een nieuwe update klaar in de playstore (v 1.07)",
+    "niveau": "info",
+    "doel": "alle"
+  }
 }
