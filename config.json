@@ -1,5 +1,5 @@
 {
-  "versie": 77,
+  "versie": 78,
   "ruisPatronen": [
     "stank/hind",
     "lucht",
@@ -147,7 +147,8 @@
     "katwzh": "katwijk",
     "roelvn": "roelofarendsveen",
     "rijnbg": "rijnsburg",
-    "voorsc": "voorschoten"
+    "voorsc": "voorschoten",
+    "schild": "schipluiden"
   },
   "straatBlacklist": [],
   "serverEnabled": true,
